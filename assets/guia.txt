@@ -1,0 +1,13 @@
+SALVASÓ — Identidade visual
+Capture tudo. Guarde só o necessário.
+
+Conceito: recorte de tela + visto de confirmação.
+Petróleo #102D35 — identidade e fundo escuro
+Menta #A3E5B9 — confirmação e ação
+Marfim #F7F6EF — superfícies
+Mineral #62767A — texto secundário
+Segoe UI — família tipográfica preferida para Windows
+
+Use o ícone escuro como ícone principal do programa; o ícone claro é uma alternativa para superfícies escuras. O símbolo isolado pode ser usado em fundos de contraste adequado. Preserve margem livre e proporções.
+Os PNGs possuem fundo transparente fora do ícone. O ICO reúne tamanhos de 16 a 256 px.
+A identidade é uma proposta inicial, ainda não aplicada ao programa Python.
